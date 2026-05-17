@@ -1,0 +1,16 @@
+=== informacoes do cliente ===
+nome: joao vitor
+telefone: 61986545872
+email: joaovitoralvesferreira517@gnail.com
+
+======================================
+         ordem de servico              
+=======================================
+
+veiculo: gol g6 1.0
+placa: PAK-2090
+servico: troca de oleo e troca de pastinha
+data: 12-03
+valor total: R$ 1258.00
+
+=======================================
